@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bitskill: Micro-Internship & Gig Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+  :root {
+    --primary: #2c5364;
+    --primary-dark: #0F2027;
+    --secondary: #0f2027c3;
+    --light: #f8fafc;
+    --dark: #1d2434;
+    --success: #10b981;
+    --border: #e2e8f0;
+    --card-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    --hover-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--light);
+    background: linear-gradient(135deg, var(--secondary), var(--primary));
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Header */
+  header {
+    background: linear-gradient(to right, var(--secondary), var(--primary));
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .logo {
+    color: white;
+  }
+  nav a {
+    color: #e2e8f0;
+  }
+  nav a:hover {
+    color: white;
+  }
+  .btn-outline {
+    border: 1px solid white;
+    color: white;
+  }
+  .btn-outline:hover {
+    background: white;
+    color: var(--primary-dark);
+  }
+  .btn-primary {
+    background: white;
+    color: var(--primary-dark);
+  }
+  .btn-primary:hover {
+    background: #dbeafe;
+  }
+
+  /* Hero Section */
+  .hero {
+    padding: 80px 0;
+    text-align: center;
+    background: linear-gradient(to bottom right, var(--secondary), var(--primary));
+    background-size: cover;
+    background-position: center;
+    color: white;
+  }
+  .hero h1 {
+    color: white;
+  }
+  .hero p {
+    color: #d1d5db;
+  }
+
+  /* Section Backgrounds */
+  section {
+    background: linear-gradient(to right, var(--secondary), var(--primary));
+    color: white;
+  }
+  .section-header h2,
+  .section-header p {
+    color: white;
+  }
+
+  /* Cards */
+  .gig-card {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .gig-title {
+    color: white;
+  }
+  .gig-details {
+    color: #e2e8f0;
+  }
+
+  /* How it works + features */
+  .step, .feature {
+    background: rgba(255,255,255,0.1);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  .step p, .feature p {
+    color: #e2e8f0;
+  }
+
+  /* Contact Form */
+  .contact-info, .form-container {
+    background: rgba(255,255,255,0.05);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  .form-group label {
+    color: #f1f5f9;
+  }
+  .form-group input,
+  .form-group textarea {
+    background: rgba(255,255,255,0.1);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+  }
+
+  /* Footer */
+  footer {
+    background: var(--primary-dark);
+    color: white;
+  }
+  .footer-column a {
+    color: #cbd5e1;
+  }
+  .footer-column a:hover {
+    color: white;
+  }
+</style>
+
+</head>
+<body>
+  <!-- Main Landing Page -->
+  <div id="main-page" class="page-container">
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <a href="#" class="logo">
+            <div class="logo-icon">B</div>
+            Bitskill India
+          </a>
+          <nav>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Find Gigs</a></li>
+              <li><a href="#">Post a Project</a></li>
+              <li><a href="#">How It Works</a></li>
+              <li><a href="#">About</a></li>
+            </ul>
+          </nav>
+
+          <!-- 🔎 Search Bar -->
+          <div class="search-wrapper">
+            <input type="text" class="search-input" placeholder="Search Bitskill...">
+            <button class="search-icon"><i class="fas fa-search"></i></button>
+            <button class="close-btn"><i class="fas fa-times"></i></button>
+          </div>
+
+          <div class="auth-buttons">
+            <button class="btn btn-outline"><a href="login.html">Login</a></button>
+            <button class="btn btn-outline"><a href="signup.html">Sign Up</a></button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1 style="color: #dbdbeb;">Connect. Learn. Earn.</h1>
+        <p style="color: #959699;">SkillUp India bridges the gap between Mumbai University students and local businesses through micro-internships and gig opportunities.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary">Find Gigs</button>
+          <button class="btn btn-outline">Post a Project</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending Gigs 1 -->
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <h2>Trending Gigs</h2>
+          <p>Explore short-term opportunities that fit your academic schedule</p>
+        </div>
+        <div class="gigs-container">
+          <!-- Gig Example -->
+          <div class="gig-card">
+            <div class="gig-image">💻</div>
+            <div class="gig-content">
+              <h3 class="gig-title">E-Commerce Data Entry Clerk</h3>
+              <div class="gig-details">
+                <span>5-10 hours/week</span>
+                <span>2 weeks</span>
+              </div>
+              <span class="gig-tag">Remote</span>
+            </div>
+            <div class="gig-payment">
+              <span>₹1500</span>
+              <button class="btn btn-primary">Apply Now</button>
+            </div>
+          </div>
+          <!-- Gig 2 -->
+          <div class="gig-card">
+            <div class="gig-image">📊</div>
+            <div class="gig-content">
+              <h3 class="gig-title">Research Data Entry Support</h3>
+              <div class="gig-details">
+                <span>5-10 hours/week</span>
+                <span>2 weeks</span>
+              </div>
+              <span class="gig-tag">Mumbai</span>
+            </div>
+            <div class="gig-payment">
+              <span>₹1500</span>
+              <button class="btn btn-primary">Apply Now</button>
+            </div>
+          </div>
+          <!-- Gig 3 -->
+          <div class="gig-card">
+            <div class="gig-image">📑</div>
+            <div class="gig-content">
+              <h3 class="gig-title">Data Entry Assistant Excel</h3>
+              <div class="gig-details">
+                <span>5-10 hours/week</span>
+                <span>2 weeks</span>
+              </div>
+              <span class="gig-tag">Remote</span>
+            </div>
+            <div class="gig-payment">
+              <span>₹1500</span>
+              <button class="btn btn-primary">Apply Now</button>
+            </div>
+          </div>
+          <!-- Gig 4 -->
+          <div class="gig-card">
+            <div class="gig-image">📂</div>
+            <div class="gig-content">
+              <h3 class="gig-title">Records Management Assistant</h3>
+              <div class="gig-details">
+                <span>6-8 hours/week</span>
+                <span>4 weeks</span>
+              </div>
+              <span class="gig-tag">Work from home</span>
+            </div>
+            <div class="gig-payment">
+              <span>₹2500</span>
+              <button class="btn btn-primary">Apply Now</button>
+            </div>
+          </div>
+          <!-- Gig 5 -->
+          <div class="gig-card">
+            <div class="gig-image">🚀</div>
+            <div class="gig-content">
+              <h3 class="gig-title">Data Entry Assistant For Startup</h3>
+              <div class="gig-details">
+                <span>5-10 hours/week</span>
+                <span>2 weeks</span>
+              </div>
+              <span class="gig-tag">Mumbai</span>
+            </div>
+            <div class="gig-payment">
+              <span>₹1500</span>
+              <button class="btn btn-primary">Apply Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+        </div>
+      </div>
+    </section>
+
+     <!-- How It Works -->
+    <section class="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <h2>How It Works</h2>
+          <p>Simple steps to connect students with businesses for micro-internships</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Create Profile</h3>
+            <p>Students showcase skills and availability. Businesses list project requirements.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>Find Match</h3>
+            <p>Search and filter based on skills, duration, payment, and location preferences.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>Connect & Work</h3>
+            <p>Communicate through our platform and complete the project milestones.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">4</div>
+            <h3>Get Paid</h3>
+            <p>Secure milestone-based payments upon project completion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+<!-- Key Features -->
+    <section class="key-features">
+      <div class="container">
+        <div class="section-header">
+          <h2>Key Features</h2>
+          <p>Designed specifically for students and businesses in Mumbai</p>
+        </div>
+    
+        <div class="features">
+          <div class="feature">
+            <div class="feature-icon">📋</div>
+            <h3>Micro-Gig Listings</h3>
+            <p>Short-term projects tailored to fit student schedules and academic commitments.</p>
+          </div>
+        
+          <div class="feature">
+            <div class="feature-icon">🎯</div>
+            <h3>Student Skill Profiles</h3>
+            <p>Showcase academic background, skills, and availability to potential employers.</p>
+          </div>
+        
+          <div class="feature">
+            <div class="feature-icon">💬</div>
+            <h3>Communication Hub</h3>
+            <p>In-platform messaging for seamless project discussions and updates.</p>
+          </div>
+        
+          <div class="feature">
+            <div class="feature-icon">💰</div>
+            <h3>Milestone Payments</h3>
+            <p>Secure payment system that releases funds upon completion of project milestones.</p>
+          </div>
+        
+          <div class="feature">
+            <div class="feature-icon">⭐</div>
+            <h3>Rating System</h3>
+            <p>Build credibility through feedback from completed projects.</p>
+          </div>
+        
+          <div class="feature">
+            <div class="feature-icon">📊</div>
+            <h3>Dashboard Tracking</h3>
+            <p>Monitor applications, earnings, and ongoing projects in one place.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+        <div class="queries-header">
+          <body style="margin:0;">
+            <div style="min-height:100px; display:flex; align-items:center; justify-content:center;">
+                <div style="text-align:center; max-width:700px; padding:16px;">
+                    <h2 style=" font-weight: 900; margin:0 0 8px 0;">Any Queries?</h2>
+                     <p style="margin:0;">Solve your queries and doubts with experienced users and have a chat with them</p>
+                </div>
+              </div>
+        </body>
+
+        </div>
+
+        <div class="container1">
+            
+    <!-- Ask a Question -->
+    <section>
+      <h2>Ask a Question</h2>
+      <form class="question-form" onsubmit="postQuestion(event)">
+        <textarea id="questionText" placeholder="Type your question here..." required></textarea>
+        <button type="submit" class="btn">Post Question</button>
+      </form>
+    </section>
+
+    <!-- Questions Feed -->
+    <section>
+      <h2>Questions</h2>
+      <div id="questionsList"></div>
+    </section>
+
+    <!--chat wala section -->
+    <section class="chat-box">
+      <h2>Live Chat</h2>
+      <div class="chat-messages" id="chatMessages"></div>
+      <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type a message...">
+        <button class="btn" onclick="sendMessage()">Send</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- email done -->
+  <div class="section-title">
+    <h1>Join Our Community</h1>
+    <p>Subscribe with your email and phone number to get the latest updates, news, and offers directly in your inbox.</p>
+  </div>
+
+  <!-- Info + Form -->
+  <section class="section-container" style="display: flex; justify-content: center; align-items: center; gap: 40px; padding: 40px;">
+
+  <!-- Left side info -->
+  <div class="info" style="max-width: 800px;">
+    <h2>Why Subscribe?</h2>
+    <p>
+      By joining our mailing list, you’ll be the first to know about our newest features, 
+      exclusive discounts, and upcoming events. Stay informed and connected with us.
+    </p>
+  </div>
+
+  <!-- Right side form -->
+  <div class="form-container" style="max-width: 400px; background: #f9f9f9; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+    <h3>Subscribe Now</h3>
+    <form id="login-form">
+      
+      <!-- Email -->
+      <div class="form-group" style="margin-bottom: 20px;">
+        <label for="login-email">Email Address</label>
+        <div class="input-with-icon" style="display: flex; align-items: center; gap: 15px;">
+          <i class="fas fa-envelope" style="font-size: 18px; color: #555;"></i>
+          <input type="email" id="login-email" required placeholder="your.email@example.com" 
+                 style="flex: 1; padding: 10px;">
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group" style="margin-bottom: 20px;">
+        <label for="login-password">Password</label>
+        <div class="input-with-icon" style="display: flex; align-items: center; gap: 15px;">
+          <i class="fas fa-lock" style="font-size: 18px; color: #555;"></i>
+          <input type="password" id="login-password" required placeholder="Enter your password" 
+                 style="flex: 1; padding: 10px;">
+        </div>
+      </div>
+
+      <!-- Checkbox -->
+      <div style="margin-bottom: 20px;">
+        <label>
+          <input type="checkbox" required>
+          I agree to receive all emails and updates.
+        </label>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" style="padding: 10px 20px; border: none; background: #203a9a; color: white; border-radius: 5px; cursor: pointer;">
+        Submit
+      </button>
+    </form>
+  </div>
+
+</section>
+
+
+
+    
+    
+    
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>Bitskill India</h3>
+            <p>Bridging the gap between Mumbai University students and local businesses through micro-internships.</p>
+          </div>
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Find Gigs</a></li>
+              <li><a href="#">Post a Project</a></li>
+              <li><a href="#">How It Works</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Success Stories</a></li>
+              <li><a href="#">For Businesses</a></li>
+              <li><a href="#">For Students</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul>
+              <li><a href="mailto:info@sbitskill_india.com">info@bitskill_india.com</a></li>
+              <li><a href="tel:+912212345678">+91 22 1234 5678</a></li>
+              <li>Mumbai, India</li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 Bitskill India. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const searchWrapper = document.querySelector(".search-wrapper");
+      const searchInput = document.querySelector(".search-input");
+      const searchIcon = document.querySelector(".search-icon");
+      const closeBtn = document.querySelector(".close-btn");
+
+      searchIcon.addEventListener("click", () => {
+        searchWrapper.classList.add("active");
+        searchInput.focus();
+      });
+
+      closeBtn.addEventListener("click", () => {
+        searchWrapper.classList.remove("active");
+        searchInput.value = "";
+      });
+    });
+
+    const questionsList = document.getElementById("questionsList");
+    const chatMessages = document.getElementById("chatMessages");
+
+    // Post a Question
+    function postQuestion(e) {
+      e.preventDefault();
+      const questionText = document.getElementById("questionText").value;
+
+      const questionDiv = document.createElement("div");
+      questionDiv.classList.add("question");
+      questionDiv.innerHTML = `
+        <p><strong>User:</strong> ${questionText}</p>
+        <div class="comments"></div>
+        <form class="reply-form" onsubmit="postReply(event, this)">
+          <input type="text" placeholder="Write a reply..." required>
+          <button type="submit" class="btn">Reply</button>
+        </form>
+      `;
+      questionsList.prepend(questionDiv);
+      document.getElementById("questionText").value = "";
+    }
+
+    // Post a Reply
+    function postReply(e, form) {
+      e.preventDefault();
+      const replyText = form.querySelector("input").value;
+      const commentsDiv = form.previousElementSibling;
+
+      const replyP = document.createElement("p");
+      replyP.innerHTML = `<strong>Reply:</strong> ${replyText}`;
+      commentsDiv.appendChild(replyP);
+
+      form.querySelector("input").value = "";
+    }
+
+    // Chat Functionality
+    function sendMessage() {
+      const input = document.getElementById("chatInput");
+      const message = input.value.trim();
+      if (message) {
+        const msgP = document.createElement("p");
+        msgP.textContent = message;
+        chatMessages.appendChild(msgP);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+        input.value = "";
+      }
+    }
+  </script>
+</body>
+</html>
